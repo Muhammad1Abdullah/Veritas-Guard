@@ -1,0 +1,6 @@
+{
+  "name": "Loan & Investment Legitimacy Checker",
+  "description": "Multi-stage AI verification tool to analyze loan offers and investment schemes for scam indicators, Ponzi structures, and advance-fee fraud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
